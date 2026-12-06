@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+<title id="title">야드 셔틀 경로 예시</title><desc id="desc">예시 구간에서 도보·대기·탑승·환승을 함께 계산합니다.</desc>
+<rect width="900" height="330" rx="18" fill="#f5f7fb"/>
+<g font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" fill="#14233a">
+<text x="30" y="38" font-size="25" font-weight="700">야드 셔틀 경로 예시</text>
+<text x="30" y="64" font-size="15" fill="#51647c">예시 구간에서 도보·대기·탑승·환승을 함께 계산합니다.</text>
+<rect x="30.0" y="90" width="261.3333333333333" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="160.66666666666666" y="117" text-anchor="middle" font-size="15">출발 시설</text>
+<text x="305.3333333333333" y="118" text-anchor="middle" fill="#2b7a83">→</text>
+<rect x="319.3333333333333" y="90" width="261.3333333333333" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="450.0" y="117" text-anchor="middle" font-size="15">도보</text>
+<text x="594.6666666666666" y="118" text-anchor="middle" fill="#2b7a83">→</text>
+<rect x="608.6666666666666" y="90" width="261.3333333333333" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="739.3333333333333" y="117" text-anchor="middle" font-size="15">출발 정류장</text>
+<text x="450" y="155" text-anchor="middle" fill="#2b7a83">↓</text>
+<rect x="30.0" y="165" width="261.3333333333333" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="160.66666666666666" y="192" text-anchor="middle" font-size="15">셔틀 탑승</text>
+<text x="305.3333333333333" y="193" text-anchor="middle" fill="#2b7a83">→</text>
+<rect x="319.3333333333333" y="165" width="261.3333333333333" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="450.0" y="192" text-anchor="middle" font-size="15">환승 정류장</text>
+<text x="594.6666666666666" y="193" text-anchor="middle" fill="#2b7a83">→</text>
+<rect x="608.6666666666666" y="165" width="261.3333333333333" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="739.3333333333333" y="192" text-anchor="middle" font-size="15">도착 정류장</text>
+<text x="450" y="230" text-anchor="middle" fill="#2b7a83">↓</text>
+<rect x="30.0" y="240" width="406.0" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="233.0" y="267" text-anchor="middle" font-size="15">도보</text>
+<text x="450.0" y="268" text-anchor="middle" fill="#2b7a83">→</text>
+<rect x="464.0" y="240" width="406.0" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="667.0" y="267" text-anchor="middle" font-size="15">목적 시설</text>
+</g></svg>

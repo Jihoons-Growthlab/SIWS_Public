@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" role="img" aria-labelledby="title desc">
+<title id="title">ERP에서 디지털 트윈까지</title><desc id="desc">생산 업무 데이터가 관제와 3D 재생의 공통 원천이 됩니다.</desc>
+<rect width="900" height="405" rx="18" fill="#f5f7fb"/>
+<g font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" fill="#14233a">
+<text x="30" y="38" font-size="25" font-weight="700">ERP에서 디지털 트윈까지</text>
+<text x="30" y="64" font-size="15" fill="#51647c">생산 업무 데이터가 관제와 3D 재생의 공통 원천이 됩니다.</text>
+<rect x="30.0" y="90" width="261.3333333333333" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="160.66666666666666" y="117" text-anchor="middle" font-size="15">기준정보</text>
+<text x="305.3333333333333" y="118" text-anchor="middle" fill="#2b7a83">→</text>
+<rect x="319.3333333333333" y="90" width="261.3333333333333" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="450.0" y="117" text-anchor="middle" font-size="15">설계·제조 BOM</text>
+<text x="594.6666666666666" y="118" text-anchor="middle" fill="#2b7a83">→</text>
+<rect x="608.6666666666666" y="90" width="261.3333333333333" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="739.3333333333333" y="117" text-anchor="middle" font-size="15">자재 소요계획</text>
+<text x="450" y="155" text-anchor="middle" fill="#2b7a83">↓</text>
+<rect x="30.0" y="165" width="261.3333333333333" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="160.66666666666666" y="192" text-anchor="middle" font-size="15">작업지시·실적</text>
+<text x="305.3333333333333" y="193" text-anchor="middle" fill="#2b7a83">→</text>
+<rect x="319.3333333333333" y="165" width="261.3333333333333" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="450.0" y="192" text-anchor="middle" font-size="15">블록 이동</text>
+<text x="594.6666666666666" y="193" text-anchor="middle" fill="#2b7a83">→</text>
+<rect x="608.6666666666666" y="165" width="261.3333333333333" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="739.3333333333333" y="192" text-anchor="middle" font-size="15">탑재 계획</text>
+<text x="450" y="230" text-anchor="middle" fill="#2b7a83">↓</text>
+<rect x="30.0" y="240" width="840.0" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="450.0" y="267" text-anchor="middle" font-size="15">ERP 조회·시연용 스냅샷</text>
+<text x="450" y="305" text-anchor="middle" fill="#2b7a83">↓</text>
+<rect x="30.0" y="315" width="406.0" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="233.0" y="342" text-anchor="middle" font-size="15">포털 관제·호선 진척</text>
+<text x="450.0" y="343" text-anchor="middle" fill="#2b7a83">→</text>
+<rect x="464.0" y="315" width="406.0" height="43" rx="9" fill="#fff" stroke="#c9d9ed"/>
+<text x="667.0" y="342" text-anchor="middle" font-size="15">Unity 야드·탑재 재생</text>
+</g></svg>
