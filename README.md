@@ -4,6 +4,8 @@
 
 **[SIWS 라이브 데모 열기](https://hoonsgrouthlab.win)**
 
+로그인 화면에서 **데모 계정으로 체험하기**를 누르면 아이디와 비밀번호 입력 없이 입장합니다. 가상 데이터로 ERP·생산 관제 조회, 탑재 지연 시뮬레이션, 셔틀 길찾기, 3D 트윈, 챗봇을 체험할 수 있습니다. 업무 데이터 변경과 저장은 차단됩니다.
+
 ![Unity 디지털 트윈에서 작업자가 야드를 걷는 화면](docs/media/twin/walk-worker-polish.gif)
 
 `Python` · `PostgreSQL` · `Redis` · `InfluxDB` · `Unity 6 (C#, URP, UI Toolkit, WebGL)` · `FastAPI` · `MCP` · `Ollama` · `Docker` · `Nginx` · `Cloudflare Tunnel` · `Claude Code` · `Codex`
