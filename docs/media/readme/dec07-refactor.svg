@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="748" viewBox="0 0 1040 748" role="img" aria-labelledby="title desc">
+  <title id="title">SIWS 화면 리팩터링의 이유와 결과</title>
+  <desc id="desc">HTML은 기존 경로에 두고 스타일과 스크립트를 분리해 Vite로 빌드한다. 계정 메뉴를 공통화해 화면을 이동해도 같은 곳에서 확인한다. 장비 모니터링은 확인 목적에 따라 3D 장비, 현황판, 야드 지도, 조선소 배치로 나눠 한 뷰어를 공유한다.</desc>
+  <defs>
+    <style>
+      text { font-family: Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",sans-serif; }
+      .eyebrow { font-size: 16px; font-weight: 700; letter-spacing: 2.2px; fill: #8de0d1; }
+      .title { font-size: 40px; font-weight: 750; letter-spacing: -1.4px; fill: #f0f6f7; }
+      .section { font-size: 24px; font-weight: 720; letter-spacing: -.5px; fill: #f0f6f7; }
+      .cell { font-size: 19px; font-weight: 650; fill: #f0f6f7; }
+      .body { font-size: 19px; font-weight: 450; fill: #bccecf; }
+      .small { font-size: 16px; font-weight: 500; fill: #bccecf; }
+      .accent { fill: #8de0d1; }
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1l5 3-5 3" fill="none" stroke="#7db2ae" stroke-width="1.4"/></marker>
+  </defs>
+  <rect width="1040" height="748" rx="26" fill="#101d23"/>
+  <rect x="1" y="1" width="1038" height="746" rx="25" fill="none" stroke="#355258"/>
+  <text x="52" y="57" class="eyebrow">SIWS · 2026.12.07</text>
+  <text x="51" y="108" class="title">화면은 익숙하게, 수정은 한곳에서</text>
+
+  <rect x="52" y="143" width="936" height="169" rx="16" fill="#192d34" stroke="#3e5961"/>
+  <text x="75" y="181" class="section">빌드 구조 · 화면마다 섞여 있던 코드를 분리</text>
+  <rect x="75" y="201" width="290" height="50" rx="10" fill="#102229" stroke="#3e5961"/>
+  <text x="92" y="232" class="cell">기존 HTML + CSS·스크립트</text>
+  <path d="M370 226h38" stroke="#7db2ae" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="414" y="201" width="127" height="50" rx="10" fill="#214944" stroke="#70aa9e"/>
+  <text x="477" y="232" text-anchor="middle" class="cell">Vite 빌드</text>
+  <path d="M546 226h38" stroke="#7db2ae" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="590" y="201" width="375" height="50" rx="10" fill="#102229" stroke="#3e5961"/>
+  <text x="607" y="232" class="cell">같은 주소에서 Portal·ERP 제공</text>
+  <text x="75" y="282" class="body">공통 코드를 찾기 쉬워지고, 파일이 바뀔 때만 새 자산을 받습니다.</text>
+
+  <rect x="52" y="332" width="936" height="113" rx="16" fill="#192d34" stroke="#3e5961"/>
+  <text x="75" y="372" class="section">계정 메뉴 · 어느 화면에서도 같은 자리</text>
+  <text x="75" y="409" class="body">아바타 열기</text>
+  <path d="M186 403h35" stroke="#7db2ae" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="235" y="409" class="body">로그인 이름·이메일·소속 확인</text>
+  <path d="M520 403h35" stroke="#7db2ae" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="568" y="409" class="body">같은 메뉴에서 로그아웃</text>
+
+  <rect x="52" y="465" width="936" height="226" rx="16" fill="#192d34" stroke="#3e5961"/>
+  <text x="75" y="505" class="section">장비 모니터링 · 확인하려는 목적에 맞춰 선택</text>
+  <g>
+    <rect x="75" y="530" width="209" height="91" rx="10" fill="#102229" stroke="#3e5961"/>
+    <text x="91" y="566" class="cell accent">3D 장비</text>
+    <text x="91" y="594" class="small">붐·훅·인양 상태</text>
+    <rect x="302" y="530" width="209" height="91" rx="10" fill="#102229" stroke="#3e5961"/>
+    <text x="318" y="566" class="cell accent">현황판</text>
+    <text x="318" y="594" class="small">장비별 가동·하중</text>
+    <rect x="529" y="530" width="209" height="91" rx="10" fill="#102229" stroke="#3e5961"/>
+    <text x="545" y="566" class="cell accent">야드 지도</text>
+    <text x="545" y="594" class="small">장비 위치·동선</text>
+    <rect x="756" y="530" width="209" height="91" rx="10" fill="#102229" stroke="#3e5961"/>
+    <text x="772" y="566" class="cell accent">조선소 배치</text>
+    <text x="772" y="594" class="small">시설 검색·상세</text>
+  </g>
+  <text x="75" y="660" class="body">3D 뷰어 하나를 큰 화면과 오른쪽 패널에서 함께 씁니다.</text>
+</svg>
